@@ -22,7 +22,7 @@ After running `./install.sh`:
 ## Install
 
 ```bash
-git clone https://github.com/<you>/claude-mac-profiles.git
+git clone https://github.com/alpha0490/claude-mac-profiles.git
 cd claude-mac-profiles
 chmod +x install.sh uninstall.sh
 ./install.sh
